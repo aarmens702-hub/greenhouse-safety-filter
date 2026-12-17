@@ -6,7 +6,7 @@ title: "Separating Safety from Profit"
 
 Aarmen Sidhu, Simon Fraser University
 
-Under review at the AAAI-27 Workshop on AI in Agriculture (Agri AI), Montréal, 2027.
+Accepted as a poster at the AAAI-27 Workshop on AI in Agriculture (Agri AI), Montréal, February 2027.
 
 **[Paper (PDF)](Sidhu_2026_safety_filter.pdf)** · **[Code](https://github.com/aarmens702-hub/greenhouse-safety-filter)**
 
@@ -22,7 +22,7 @@ Greenhouse controllers must earn a profit while keeping humidity, temperature an
 @misc{sidhu2026safetyfilter,
   author = {Sidhu, Aarmen},
   title  = {Separating Safety from Profit: A Predictive Safety Filter for Greenhouse Climate Control},
-  note   = {Under review at the AAAI-27 Workshop on AI in Agriculture},
+  note   = {Poster, AAAI-27 Workshop on AI in Agriculture (Agri AI)},
   year   = {2026},
   url    = {https://aarmens702-hub.github.io/greenhouse-safety-filter/}
 }

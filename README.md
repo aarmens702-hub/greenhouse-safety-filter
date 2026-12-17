@@ -5,7 +5,7 @@ Predictive Safety Filter for Greenhouse Climate Control* (2026), built on
 [GreenLight-Gym](https://github.com/BartvLaatum/GreenLight-Gym2) (gl_gym 0.3.2).
 
 **Paper:** [PDF](https://aarmens702-hub.github.io/greenhouse-safety-filter/Sidhu_2026_safety_filter.pdf)
-(under review at the AAAI-27 Workshop on AI in Agriculture).
+(accepted as a poster at the AAAI-27 Workshop on AI in Agriculture, Montréal, February 2027).
 
 ![The predictive safety filter](figures/out/fig1_system.png)
 
@@ -150,7 +150,7 @@ If you use this code, please cite the paper and GreenLight-Gym
 @misc{sidhu2026safetyfilter,
   author = {Sidhu, Aarmen},
   title  = {Separating Safety from Profit: A Predictive Safety Filter for Greenhouse Climate Control},
-  note   = {Under review at the AAAI-27 Workshop on AI in Agriculture},
+  note   = {Poster, AAAI-27 Workshop on AI in Agriculture (Agri AI)},
   year   = {2026},
   url    = {https://aarmens702-hub.github.io/greenhouse-safety-filter/}
 }
